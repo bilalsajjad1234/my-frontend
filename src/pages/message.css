@@ -1,0 +1,19 @@
+/* Improve the hover effects and transitions */
+.messages-list ul li:hover {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Adjust chat item text and layout */
+.messages-list ul li {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.messages-list ul li .car-name {
+  font-size: 0.9rem;
+  padding: 6px 12px;
+  border-radius: 12px;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: #fff;
+}
